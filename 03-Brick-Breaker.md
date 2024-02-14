@@ -1,0 +1,1 @@
+Similar a Pong, pero añadiendo la destrucción de bloques.
