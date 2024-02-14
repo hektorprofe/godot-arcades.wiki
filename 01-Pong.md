@@ -1,0 +1,1 @@
+Mecánicas muy básicas de movimiento y colisiones.
