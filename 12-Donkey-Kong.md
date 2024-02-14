@@ -1,0 +1,1 @@
+Manejo de plataformas, escaleras y enemigos, siendo uno de los más complejos por la variedad de mecánicas.
