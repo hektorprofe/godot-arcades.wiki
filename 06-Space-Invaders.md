@@ -1,0 +1,1 @@
+Patrones de movimiento de enemigos y disparos.
