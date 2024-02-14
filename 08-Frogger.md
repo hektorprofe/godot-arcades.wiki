@@ -1,0 +1,1 @@
+Movimiento en varias direcciones y gestión de múltiples obstáculos.
