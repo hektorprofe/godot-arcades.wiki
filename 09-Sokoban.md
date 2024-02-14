@@ -1,0 +1,1 @@
+Requiere de lógica para el movimiento y colocación de cajas.
