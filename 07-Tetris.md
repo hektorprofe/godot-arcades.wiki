@@ -1,0 +1,1 @@
+Gestión de rotaciones y líneas completas un poco más complejo.
