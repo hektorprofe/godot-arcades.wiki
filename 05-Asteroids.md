@@ -1,0 +1,1 @@
+Movimiento en 360 grados y disparos, algo más complejo por el movimiento.
