@@ -1,1 +1,0 @@
-Manejo simple de listas o arrays para el cuerpo de la serpiente.
