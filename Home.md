@@ -1,1 +1,1 @@
-Welcome to the godot-minijuegos wiki!
+Welcome to the godot-arcades wiki!
