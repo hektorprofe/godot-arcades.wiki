@@ -1,1 +1,0 @@
-Lógica para calcular números de minas adyacentes y revelado de casillas.
