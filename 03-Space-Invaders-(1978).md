@@ -1,1 +1,1 @@
-Inteligencia artificial básica para los fantasmas y gestión de laberintos.
+Similar a Asteroids en el manejo de múltiples enemigos, pero añade patrones de movimiento y ataque de los enemigos.
