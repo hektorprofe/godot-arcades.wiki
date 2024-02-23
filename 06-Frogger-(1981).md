@@ -1,1 +1,1 @@
-Control único (saltar) con generación de obstáculos.
+Debes manejar el movimiento en múltiples direcciones y lidiar con una variedad de obstáculos y enemigos que se mueven con diferentes patrones.
