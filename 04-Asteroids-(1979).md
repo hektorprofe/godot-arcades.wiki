@@ -1,1 +1,1 @@
-Movimiento en 360 grados y disparos, algo más complejo por el movimiento.
+Introduces movimiento en 360 grados y la física de los proyectiles, además de la generación y manejo de múltiples objetos (asteroides) en pantalla.
