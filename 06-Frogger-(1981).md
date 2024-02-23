@@ -1,1 +1,1 @@
-Gestión de rotaciones y líneas completas un poco más complejo.
+Control único (saltar) con generación de obstáculos.
