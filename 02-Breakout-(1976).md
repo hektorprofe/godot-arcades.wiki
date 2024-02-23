@@ -1,1 +1,1 @@
-Similar a Pong, pero añadiendo la destrucción de bloques.
+Similar a Pong en cuanto a mecánicas de rebote, pero introduces bloques que se destruyen al ser golpeados por la pelota.
