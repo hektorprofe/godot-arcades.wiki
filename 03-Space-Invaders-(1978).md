@@ -1,1 +1,1 @@
-Control único (saltar) con generación de obstáculos.
+Inteligencia artificial básica para los fantasmas y gestión de laberintos.
